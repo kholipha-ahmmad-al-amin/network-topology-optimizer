@@ -1,0 +1,17 @@
+{
+  "number": 38,
+  "name": "network-topology-optimizer",
+  "title": "Network Topology Optimizer",
+  "niche": "network reachability exploration",
+  "target_user": "networking students",
+  "primary_skill": "C graph algorithms",
+  "secondary_skills": "Optimizer, validation, documentation, privacy-aware sample data",
+  "stack": "c",
+  "kind": "c",
+  "workflow": "choose a better allocation or sequence under constraints for network reachability exploration.",
+  "input_data": "items, costs, and constraints",
+  "expected_output": "recommended allocation and tradeoffs",
+  "uniqueness": "Domain network-topology addresses network reachability exploration; workflow optimizer uses a different input and output from every other domain-workflow pair.",
+  "domain_index": 4,
+  "workflow_index": 8
+}
